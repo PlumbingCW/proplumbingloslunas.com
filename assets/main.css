@@ -243,3 +243,9 @@ footer .logo span{color:var(--amber)}
 .hero .ringwrap{visibility:hidden}
 @media(max-width:900px){.hero.has-hero:before{background:rgba(15,36,29,.80)}}
 .logo img{height:52px}@media(max-width:768px){.logo img{height:40px}}
+
+.resgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:8px 0 26px}
+.res{background:#fff;border:1px solid var(--line,#e5e7eb);border-radius:14px;padding:16px 18px}
+.res h4{font-size:17px;margin:0 0 4px}
+.res p{font-size:14.5px;line-height:1.55;margin:0;opacity:.9}
+@media(max-width:768px){.resgrid{grid-template-columns:1fr}}
